@@ -1,94 +1,81 @@
-<!--
-<h2 align="center">
-  Mohamed Abdelhalim's Portfolio 🌟
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h2>
--->
-
 <p align="center">
-  <a href="https://github.com/youssefmohana/youssefmohana/">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Computer+Vision+Engineer;AI+Researcher;Full-Stack+Developer;M.Sc+Computer+Science;&center=true&width=500&height=50&color=#89cff0">
-  </a>
-</p>
-
-<h3 align="center">
-  <samp>&gt; Welcome to my GitHub profile!
-    <b><a target="_blank" href="https://www.linkedin.com/in/yousef-mehana-908716151/">Youssef A. Mehanna</a></b>
-  </samp>
-</h3>
-
-<p align="center"> 
-  <samp>
-    <a href="https://scholar.google.com/citations?user=jB0tP34AAAAJ&hl=en">「 Google Scholar 」</a>
-    <br>
-    「 Research Engineer & Tech Mentor from <b>Egypt</b> 🇪🇬 」
-  </samp>
+  <img src="assets/banner.svg" alt="Youssef A. Mehanna: computer vision, AI research and systems in Rust" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yousef-mehana-908716151/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-<br/>
-
-# About Me 🚀
-
-<p align="left">
- <img align="right" width="350" src="https://raw.githubusercontent.com/Adam-pw/Adam-pw/main/animation_500_kxa883sd.gif" alt="Coding gif"/>
-  
- 🔭 &emsp; Currently working on Autism Learning Platform with FastAPI & PyTorch<br/><br/>
- 🎓 &emsp; M.Sc Candidate @ AASTMT (GPA: 3.96/4.0)<br/><br/>
- 🏆 &emsp; 2x MATE ROV Competition Winner 🥇🥈<br/><br/>
- 👨🏫 &emsp; Mentored 30+ competition teams to ICPC qualifications<br/><br/>
- 📧 &emsp; Reach me: youssefmohana7@gmail.com<br/><br/>
+  <a href="https://scholar.google.com/citations?user=jB0tP34AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://www.linkedin.com/in/yousef-mehana-908716151/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:youssefmohana7@gmail.com"><img src="https://img.shields.io/badge/Email-F47B3C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<br/>
+<p align="center">
+  <b><a href="#-featured-work">Featured work</a></b> ·
+  <b><a href="#-publications">Publications</a></b> ·
+  <b><a href="#-robotics-and-more">Robotics and more</a></b> ·
+  <b><a href="#-toolbox">Toolbox</a></b> ·
+  <b><a href="#-achievements">Achievements</a></b>
+</p>
 
-## 🛠️ Tech Stack
+I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer vision for health and robotics, and I wrote an operating system in Rust.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Blockchain](https://img.shields.io/badge/Blockchain-3D3D3D?style=for-the-badge&logo=blockchain-dot-com&logoColor=white)
+- 🔭 Building an autism learning platform with FastAPI and PyTorch
+- 🎓 M.Sc. in Computer Science at AASTMT, GPA 3.96 / 4.0
+- 🤝 Mentored 30+ competition teams
 
-<br/>
+## 🚀 Featured work
 
-## 🏆 Notable Projects
+### [IronMind](https://github.com/youssefmohana/IronMind): an operating system for AI engineers
 
-### **IMITASD: Autism Assessment System** `PyTorch` `OpenCV` `MDPI`
-- Achieved 0.9 correlation with therapist scores using pose estimation
-- Real-time behavioral analysis (<3s processing)
+<a href="https://github.com/youssefmohana/IronMind"><img src="https://raw.githubusercontent.com/youssefmohana/IronMind/HEAD/screenshots/desktop.png" alt="The IronMind desktop, with its clock, live system gauges and dock" width="100%"></a>
 
-### **Autonomous Underwater Vehicle** `ROS` `YOLO` `GANs`
-- Developed vision system for underwater exploration
-- Integrated VR streaming with Unity/Flask
+It boots into its own kernel, with no Linux or Windows underneath. The scheduler, drivers, file system, desktop and language-model engine are about 34,000 lines of Rust.
 
-### **Blockchain Health Platform** `Ethereum` `React` `FastAPI`
-- Secured patient data using smart contracts
-- Microservices architecture with WebSocket monitoring
+| On the same laptop | IronMind | Linux |
+|---|---:|---:|
+| 8 AI agents sharing one model | **101.5 tokens/s** | 43.0 as 8 programs, 97.0 as one |
+| Loading a model from disk | **0.36 s** | 0.52 s |
+| One chat, alone | 36.7 tokens/s | **40.4 tokens/s** |
 
-<br/>
+[See every benchmark and how it was measured](https://github.com/youssefmohana/IronMind/blob/HEAD/docs/benchmarks.md)
 
-## 📈 GitHub Stats
+### [PaperMorph](https://github.com/youssefmohana/PaperMorph): new shape, same words
 
-![Youssef's GitHub Stats](https://github-readme-stats.vercel.app/api?username=youssefmohana&show_icons=true&theme=radical)
+<a href="https://github.com/youssefmohana/PaperMorph"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/banner.svg" alt="PaperMorph: new shape, same words" width="100%"></a>
 
+A skill for Claude and Codex that moves a finished paper into a journal or conference template, between Word and LaTeX in both directions. Scripts compare every word with the original, so the text stays yours.
 
-![Youssef Graph](https://github-readme-activity-graph.vercel.app/graph?username=youssefmohana&custom_title=Youssef%20Mehanna's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)"
+### [Enhancement MultiAgent](https://github.com/youssefmohana/EnhancmentMultiAgent): smarter data augmentation
 
-<br/>
+Specialised agents choose and apply image augmentations, then quality gates check whether the results are worth training on. Vision LLM checks are in progress.
 
-## 🏅 Achievements
+## 📚 Publications
 
-- 🥈 2nd Place - MATE International ROV Competition 2021
-- 🥇 1st Place - MATE Egypt Regional 2021
-- 🏆 Ranked 2nd/210 B.Sc Graduates
-- 📚 Published in MDPI Journal (Computer Vision)
-- 👨💻 Mentored 5 ICPC Qualifiers
+| Year | Paper | Where |
+|:---:|---|---|
+| 2026 | **GazeXTextNet: Multimodal Deep Learning Framework for Improved Chest X-ray-Based Disease Diagnosis**<br>Youssef A. Mehanna, Radwa Fathalla, Mohamed Shaheen | Journal of Al-Azhar University Engineering Sector<br>[DOI](https://doi.org/10.21608/auej.2026.501974) |
+| 2024 | **IMITASD: Imitation Assessment Model for Children with Autism Based on Human Pose Estimation**<br>Hany Said, Khaled Mahar, Shaymaa Sorour, Ahmed Elsheshai, Ramy Shaaban, Mohamed Hesham, Mustafa Khadr, Youssef Mehanna, Ammar Basha, Fahima Maghraby | Mathematics (MDPI), 12(21), 3438<br>[DOI](https://doi.org/10.3390/math12213438) |
+
+**IMITASD in short:** a webcam and a mid-range computer score how a child imitates a lesson. Scoring takes under 3 seconds and correlates with therapists' scores at about 0.9, tested on 268 videos of 11 children.
+
+## 🤖 Robotics and more
+
+| Project | What it is |
+|---|---|
+| 🌊 [Autonomous Underwater Vehicle](https://github.com/youssefmohana/AUVS) | B.Sc. team project for underwater exploration: ROS, YOLO detection, image enhancement and VR. [Read the thesis](https://github.com/youssefmohana/AUVS/tree/HEAD/Thesis) |
+| 🔗 Blockchain health platform | Patient data protected by smart contracts, with Ethereum, React and FastAPI |
+| 👀 [Vision Course 2023](https://github.com/youssefmohana/VisionCourse2023) | Computer vision course notebooks, from OpenCV basics to CNNs |
+| 🎤 [Voice cloning microservice](https://github.com/youssefmohana/Voice-Cloning-MircoService) | Voice cloning served through FastAPI |
+| 📡 [IoT storage analysis](https://github.com/youssefmohana/JOIOTDB) | The same sensor app on MySQL, SQLite and TinyDB, for comparison |
+
+## 🧰 Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,rust,pytorch,tensorflow,opencv,ros,fastapi,docker,react,linux&perline=10" alt="Python, Rust, PyTorch, TensorFlow, OpenCV, ROS, FastAPI, Docker, React, Linux">
+</p>
+
+## 🏆 Achievements
+
+- 🥇 1st place, MATE ROV Egypt Regional, 2021
+- 🥈 2nd place, MATE ROV International Competition, 2021
+- 🎓 Ranked 2nd of 210 B.Sc. graduates
+- 💻 Mentored 5 ICPC qualifiers

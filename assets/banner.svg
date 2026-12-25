@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">Youssef A. Mehanna</title><desc id="d">Computer vision, AI research and systems in Rust. A human pose skeleton is being scanned on the right.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#10253a"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3cc8b4" stop-opacity="0"/><stop offset="1" stop-color="#3cc8b4" stop-opacity=".35"/></linearGradient>
+<pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#89cff0" stroke-opacity=".07"/></pattern>
+<clipPath id="c"><rect x="800" y="36" width="320" height="256"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.k{fill:#f47b3c;animation:p 2.4s ease-in-out infinite}
+.s{animation:s 5s ease-in-out infinite alternate}
+@keyframes p{50%{fill:#ffd2b8}}
+@keyframes s{from{transform:translateY(-60px)}to{transform:translateY(196px)}}
+@media (prefers-reduced-motion:reduce){.k,.s{animation:none}}
+</style>
+<rect width="1200" height="320" rx="16" fill="url(#bg)"/><rect width="1200" height="320" rx="16" fill="url(#g)"/>
+<text x="64" y="138" font-size="60" font-weight="700" fill="#f4f8fb">Youssef A. Mehanna</text>
+<text x="66" y="188" font-size="27" fill="#89cff0">Computer vision · AI research · Systems in Rust</text>
+<text class="m" x="66" y="244" font-size="20" fill="#a9b9c9">Machines that see, from pixels down to the kernel.</text>
+<g stroke="#89cff0" stroke-width="5" stroke-linecap="round"><line x1="960" y1="92" x2="960" y2="138"/><line x1="960" y1="138" x2="912" y2="150"/><line x1="960" y1="138" x2="1008" y2="150"/><line x1="912" y1="150" x2="868" y2="112"/><line x1="1008" y1="150" x2="1052" y2="112"/><line x1="868" y1="112" x2="842" y2="62"/><line x1="1052" y1="112" x2="1078" y2="62"/><line x1="960" y1="138" x2="960" y2="226"/><line x1="960" y1="226" x2="934" y2="228"/><line x1="960" y1="226" x2="986" y2="228"/><line x1="934" y1="228" x2="918" y2="276"/><line x1="986" y1="228" x2="1002" y2="276"/></g>
+<circle class="k" style="animation-delay:0.00s" cx="960" cy="92" r="6"/><circle class="k" style="animation-delay:0.18s" cx="960" cy="138" r="6"/><circle class="k" style="animation-delay:0.36s" cx="912" cy="150" r="6"/><circle class="k" style="animation-delay:0.54s" cx="1008" cy="150" r="6"/><circle class="k" style="animation-delay:0.72s" cx="868" cy="112" r="6"/><circle class="k" style="animation-delay:0.90s" cx="1052" cy="112" r="6"/><circle class="k" style="animation-delay:1.08s" cx="842" cy="62" r="6"/><circle class="k" style="animation-delay:1.26s" cx="1078" cy="62" r="6"/><circle class="k" style="animation-delay:1.44s" cx="960" cy="226" r="6"/><circle class="k" style="animation-delay:1.62s" cx="934" cy="228" r="6"/><circle class="k" style="animation-delay:1.80s" cx="986" cy="228" r="6"/><circle class="k" style="animation-delay:1.98s" cx="918" cy="276" r="6"/><circle class="k" style="animation-delay:2.16s" cx="1002" cy="276" r="6"/>
+<g clip-path="url(#c)"><g class="s"><rect x="800" y="36" width="320" height="60" fill="url(#sc)"/><rect x="800" y="95" width="320" height="2" fill="#3cc8b4"/></g></g>
+<path d="M800 66V36H830M1090 36H1120V66M1120 262V292H1090M830 292H800V262" fill="none" stroke="#3cc8b4" stroke-width="4"/>
+</svg>
