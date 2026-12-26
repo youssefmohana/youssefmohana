@@ -1,11 +1,17 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Youssef A. Mehanna: computer vision, AI research and systems in Rust" width="100%">
+  <img src="assets/banner.svg" alt="Youssef A. Mehanna, research engineer from Egypt: AI that sees, AI for health, an operating system in Rust, tools that check AI code, and published research" width="100%">
 </p>
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=jB0tP34AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://www.linkedin.com/in/yousef-mehana-908716151/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:youssefmohana7@gmail.com"><img src="https://img.shields.io/badge/Email-F47B3C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/youssefmohana?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/youssefmohana?style=for-the-badge&logo=github&label=Total%20stars&color=e3b341" alt="Total GitHub stars"></a>
+  <a href="https://github.com/youssefmohana/PaperMorph"><img src="https://img.shields.io/github/stars/youssefmohana/PaperMorph?style=for-the-badge&label=PaperMorph%20stars&color=6b5fc7" alt="PaperMorph stars"></a>
+  <a href="https://github.com/youssefmohana?tab=followers"><img src="https://img.shields.io/github/followers/youssefmohana?style=for-the-badge&label=Followers&color=2f9f8f" alt="GitHub followers"></a>
 </p>
 
 <p align="center">
@@ -88,6 +94,8 @@ I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer 
 <p><a href="https://github.com/youssefmohana/EnhancmentMultiAgent"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/EnhancmentMultiAgent#-quick-start"><kbd>&nbsp;▶&nbsp;Quick&nbsp;start&nbsp;</kbd></a></p>
 
 ## 📚 Publications
+
+<a href="https://scholar.google.com/citations?user=jB0tP34AAAAJ&hl=en"><img src="assets/scholar.svg" alt="Google Scholar, as of 26 December 2026: 7 citations, h-index 1, 2 journal papers. Citations by year: 1 in 2025, 6 in 2026." width="100%"></a>
 
 | Year | Paper | Where |
 |:---:|---|---|
