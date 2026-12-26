@@ -60,13 +60,20 @@ I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer 
 
 **Change the template, not the words.** PaperMorph is a skill for Claude and Codex that moves a finished paper into a new template, between Word and LaTeX in both directions, and scripts compare every word with the original.
 
+<p align="center">
+<a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-words.svg" alt="Same words: every line of the old page is found again on the new page" width="49%"></a> <a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-template.svg" alt="Any template, both ways: Word or LaTeX in, Word or LaTeX out" width="49%"></a>
+<a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-look.svg" alt="Four reviewers look at the pages: a picture that covers text is found and moved" width="49%"></a> <a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-references.svg" alt="References checked: wrong ones are marked, related papers go into a separate file" width="49%"></a>
+</p>
+
+🆕 **Reference Finder:** if you ask, it looks up your references in public databases and suggests related papers in a separate file. Nothing is sent before you say yes.
+
 | 📄 3 published papers | ✍️ Text | 📚 References | 🔗 Citations |
 |---|---|---|---|
 | Moved from their own LaTeX style to IEEE | 2,097 blocks compared, **0 changed** | **176 of 176** kept | **320 of 320** kept |
 
 <sub>In one of the three papers, four author commands still need a look by a person.</sub>
 
-<p><a href="https://github.com/youssefmohana/PaperMorph"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#quick-start"><kbd>&nbsp;▶&nbsp;Quick&nbsp;start&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#tried-on-published-papers"><kbd>&nbsp;📊&nbsp;Results&nbsp;</kbd></a></p>
+<p><a href="https://github.com/youssefmohana/PaperMorph"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#quick-start"><kbd>&nbsp;▶&nbsp;Quick&nbsp;start&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#how-it-works"><kbd>&nbsp;⚙️&nbsp;How&nbsp;it&nbsp;works&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#tried-on-published-papers"><kbd>&nbsp;📊&nbsp;Results&nbsp;</kbd></a></p>
 
 <br>
 
