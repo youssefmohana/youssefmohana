@@ -95,7 +95,7 @@ I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer 
 
 ## 📚 Publications
 
-<a href="https://scholar.google.com/citations?user=jB0tP34AAAAJ&hl=en"><img src="assets/scholar.svg" alt="Google Scholar, as of 26 December 2026: 7 citations, h-index 1, 2 journal papers. Citations by year: 1 in 2025, 6 in 2026." width="100%"></a>
+<a href="https://openalex.org/works?filter=doi:10.3390/math12213438%7C10.21608/auej.2026.501974"><img src="assets/citations.svg" alt="OpenAlex, as of 26 December 2026: citations 8, h-index 1, journal papers 2. Citations by year: 2 in 2025, 6 in 2026." width="100%"></a>
 
 | Year | Paper | Where |
 |:---:|---|---|
