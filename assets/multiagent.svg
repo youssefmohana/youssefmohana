@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">Enhancement MultiAgent</title><desc id="d">Smarter data augmentation. Images move through a quality gate and a bad one is turned away.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0f2b30"/></linearGradient></defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.g{transform:translate(1080px,130px)}.a1{transform:translate(1010px,130px);animation:go 7.5s linear infinite}.a2{transform:translate(1100px,130px);animation:go 7.5s linear infinite 2.5s backwards}.bad{transform:translate(870px,130px);animation:no 7.5s linear infinite 5s backwards}
+@keyframes go{0%{transform:translate(780px,130px);opacity:0}8%{opacity:1}60%{opacity:1}68%,100%{transform:translate(1140px,130px);opacity:0}}
+@keyframes no{0%{transform:translate(780px,130px);opacity:0}8%{opacity:1}24%{transform:translate(895px,130px);opacity:1}40%,100%{transform:translate(860px,215px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1198" height="258" rx="16" fill="url(#bg)" stroke="#5fd0bf" stroke-opacity=".45" stroke-width="2"/>
+<text x="56" y="108" font-size="52" font-weight="700" fill="#f4f8fb">Enhancement MultiAgent</text>
+<text x="58" y="158" font-size="29" fill="#5fd0bf">Smarter data augmentation</text>
+<text x="58" y="208" font-size="23" fill="#b4c2d0">Agents make the images. Quality gates judge them.</text><path d="M770 130H1150" stroke="#40566a" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/><rect x="942" y="44" width="16" height="172" rx="8" fill="#5fd0bf"/><g class="g a1"><rect x="-32" y="-32" width="64" height="64" rx="9" fill="#0a101b" stroke="#89cff0" stroke-width="3"/><circle cx="13" cy="-13" r="7" fill="#89cff0"/><path d="M-26 22L-8 -4L6 14L14 6L26 22Z" fill="#89cff0"/></g><g class="g a2"><rect x="-32" y="-32" width="64" height="64" rx="9" fill="#0a101b" stroke="#ffd166" stroke-width="3"/><circle cx="13" cy="-13" r="7" fill="#ffd166"/><path d="M-26 22L-8 -4L6 14L14 6L26 22Z" fill="#ffd166"/></g><g class="g bad"><rect x="-32" y="-32" width="64" height="64" rx="9" fill="#0a101b" stroke="#ff7b72" stroke-width="3"/><circle cx="13" cy="-13" r="7" fill="#ff7b72"/><path d="M-26 22L-8 -4L6 14L14 6L26 22Z" fill="#ff7b72"/></g>
+</svg>

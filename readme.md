@@ -24,50 +24,61 @@ I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer 
 
 ## 🚀 Featured work
 
-### [IronMind](https://github.com/youssefmohana/IronMind): an operating system for AI agents
+<h3><a href="https://github.com/youssefmohana/IronMind"><img src="assets/ironmind.svg" alt="IronMind: an operating system for AI agents" width="100%"></a></h3>
+
+**Let AI agents work on your PC, without handing them your PC.** IronMind boots into its own kernel, with no Linux or Windows underneath.
 
 <a href="https://github.com/youssefmohana/IronMind"><img src="https://raw.githubusercontent.com/youssefmohana/IronMind/HEAD/docs/assets/demo.gif" alt="A recording of IronMind: neofetch in the terminal, a chat, eight agents at work, and a small network learning" width="100%"></a>
 
-**Let AI agents work on your PC, without handing them your PC.** IronMind boots into its own kernel, with no Linux or Windows underneath. The kernel, drivers, desktop, shell and language-model engine are about 49,000 lines of Rust, in one 5.4 MB file.
+| 🧠 One model, many agents | 🛡️ 900 of 900 attacks contained | 🖥️ A full desktop |
+|---|---|---|
+| Up to 32 agents share one copy. Make an agent's card bigger, and it gets more of the model. | 30 kinds of attack, 30 runs each. Only the attacking job ended. | 16 apps, 140 shell commands, and Arabic support. |
 
-- 🧠 Up to 32 agents share one copy of a model
-- 🛡️ Programs run cut off from the kernel, and their file changes wait for your yes
-- 🖥️ 16 apps, 140 shell commands, and Arabic support
+<img src="assets/ironmind-chart.svg" alt="Against Linux on the same laptop. 8 AI agents: 122 tokens/s, Linux 42 as 8 programs. Starting a walled-off program: 2.1 ms, Linux 6.2 with bubblewrap. Loading a model: 0.33 s, Linux 0.97. One chat alone: 38.8 tokens/s, Linux 41.1." width="100%">
 
-| On the same laptop | IronMind | Linux |
-|---|---:|---:|
-| 8 AI agents | **122 tokens/s** | 42 as 8 programs, 118 as one |
-| Starting a cut-off program | **2.1 ms** | 6.2 ms with bubblewrap |
-| Loading a model from disk | **0.33 s** | 0.97 s |
-| One chat, alone | 38.8 tokens/s | **41.1 tokens/s** |
+<sub>Run as one batched program, Linux reaches 118 tokens/s with 8 agents. IronMind is young and tested only in virtual machines, by its own author.</sub>
 
-IronMind is young and tested only in virtual machines. [See every benchmark](https://github.com/youssefmohana/IronMind/blob/HEAD/docs/benchmarks.md)
+<p><a href="https://github.com/youssefmohana/IronMind"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/IronMind#try-it"><kbd>&nbsp;▶&nbsp;Try&nbsp;it&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/IronMind/blob/HEAD/docs/benchmarks.md"><kbd>&nbsp;📊&nbsp;Benchmarks&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/IronMind#under-attack"><kbd>&nbsp;🛡️&nbsp;Attack&nbsp;results&nbsp;</kbd></a></p>
 
-### [Tellback](https://github.com/youssefmohana/Dev-Tellback): your AI wrote it, can you say what it does? 🆕
-
-<a href="https://github.com/youssefmohana/Dev-Tellback"><img src="https://raw.githubusercontent.com/youssefmohana/Dev-Tellback/HEAD/docs/images/hero.svg" alt="Tellback: the agent said all tests pass, and Tellback found edits made after the last test run" width="100%"></a>
-
-For the person who signs off on code an AI wrote. Tellback shows what changed in each function, who calls it, and what the agent never mentioned. It works from your code, git history and the agent's own log. There is no AI model inside, and the review stays on your computer.
-
-Written in Rust. Works in VS Code, Cursor, Windsurf and VSCodium, and in other editors through a language server.
-
-<details>
-<summary><b>Watch a review</b></summary>
 <br>
-<img src="https://raw.githubusercontent.com/youssefmohana/Dev-Tellback/HEAD/docs/gifs/review.gif" alt="The Tellback Review page: changed functions, with facts, callers and the difference" width="100%">
-</details>
 
-### [PaperMorph](https://github.com/youssefmohana/PaperMorph): new shape, same words
+<h3><a href="https://github.com/youssefmohana/Dev-Tellback"><img src="assets/tellback.svg" alt="Tellback: your AI wrote it, can you say what it does?" width="100%"></a></h3>
 
-<a href="https://github.com/youssefmohana/PaperMorph"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/banner.svg" alt="PaperMorph: new shape, same words" width="100%"></a>
+**The agent said "all tests pass". Did it run them after its last edit?** Tellback checks the agent's words against your code, git history and the agent's own log. There is no AI model inside.
 
-A skill for Claude and Codex that moves a finished paper into a journal or conference template, between Word and LaTeX in both directions. Scripts compare every word with the original, so the text stays yours.
+<a href="https://github.com/youssefmohana/Dev-Tellback"><img src="https://raw.githubusercontent.com/youssefmohana/Dev-Tellback/HEAD/docs/gifs/review.gif" alt="The Tellback Review page: changed functions, with facts, callers and the difference" width="100%"></a>
 
-<a href="https://github.com/youssefmohana/PaperMorph"><img src="https://img.shields.io/github/stars/youssefmohana/PaperMorph?style=flat-square&color=6b5fc7" alt="PaperMorph stars"></a>
+| 🔍 Review | 🌊 Ripple | 🎬 Replay | 🎯 Understand |
+|---|---|---|---|
+| What changed, function by function | How far a change spreads | What the agent did, step by step | Say what changed, then see the truth |
 
-### [Enhancement MultiAgent](https://github.com/youssefmohana/EnhancmentMultiAgent): smarter data augmentation
+<p><a href="https://github.com/youssefmohana/Dev-Tellback"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/Dev-Tellback#install-in-vs-code"><kbd>&nbsp;▶&nbsp;Install&nbsp;in&nbsp;VS&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/Dev-Tellback/blob/HEAD/docs/editors.md"><kbd>&nbsp;🧩&nbsp;Other&nbsp;editors&nbsp;</kbd></a></p>
 
-Specialised agents choose and apply image augmentations, then quality gates check whether the results are worth training on. Vision LLM checks are in progress.
+<br>
+
+<h3><a href="https://github.com/youssefmohana/PaperMorph"><img src="assets/papermorph.svg" alt="PaperMorph: new shape, same words" width="100%"></a></h3>
+
+**Change the template, not the words.** PaperMorph is a skill for Claude and Codex that moves a finished paper into a new template, between Word and LaTeX in both directions, and scripts compare every word with the original.
+
+| 📄 3 published papers | ✍️ Text | 📚 References | 🔗 Citations |
+|---|---|---|---|
+| Moved from their own LaTeX style to IEEE | 2,097 blocks compared, **0 changed** | **176 of 176** kept | **320 of 320** kept |
+
+<sub>In one of the three papers, four author commands still need a look by a person.</sub>
+
+<p><a href="https://github.com/youssefmohana/PaperMorph"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#quick-start"><kbd>&nbsp;▶&nbsp;Quick&nbsp;start&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#tried-on-published-papers"><kbd>&nbsp;📊&nbsp;Results&nbsp;</kbd></a></p>
+
+<br>
+
+<h3><a href="https://github.com/youssefmohana/EnhancmentMultiAgent"><img src="assets/multiagent.svg" alt="Enhancement MultiAgent: smarter data augmentation" width="100%"></a></h3>
+
+**Your model doesn't need more images. It needs the right ones.** Tell it where your model is weak, such as low light, and it plans the augmentations to fix that.
+
+| 🟦 Geometric agent | 🟨 Photometric agent | 🟩 Generative agent | 🚦 Quality gates |
+|---|---|---|---|
+| Flip, rotate, crop, perspective | Brightness, contrast, blur, noise | Upscale, inpaint, occlusion | Classical and perceptual, with vision LLM checks in progress |
+
+<p><a href="https://github.com/youssefmohana/EnhancmentMultiAgent"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/EnhancmentMultiAgent#-quick-start"><kbd>&nbsp;▶&nbsp;Quick&nbsp;start&nbsp;</kbd></a></p>
 
 ## 📚 Publications
 

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">Tellback</title><desc id="d">Your AI wrote it. Can you say what it does? A changed function spreads to the code that calls it, and one caller is left behind.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#24150f"/></linearGradient></defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.r{transform-box:fill-box;transform-origin:center;animation:r 3.6s ease-out infinite}.n1{animation:n 3.6s infinite .5s}.n2{animation:n 3.6s infinite 1s}@keyframes r{0%{transform:scale(1);opacity:1}45%,100%{transform:scale(3.4);opacity:0}}@keyframes n{0%{fill:#8b95a3}12%,60%{fill:#ff9a6b}100%{fill:#8b95a3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1198" height="258" rx="16" fill="url(#bg)" stroke="#ff5a1f" stroke-opacity=".45" stroke-width="2"/>
+<text x="56" y="108" font-size="66" font-weight="700" fill="#f4f8fb">Tellback</text>
+<text x="58" y="158" font-size="29" fill="#ff8a5c">Your AI wrote it. Can you say what it does?</text>
+<text x="58" y="208" font-size="23" fill="#b4c2d0">See what changed, who calls it, what was left out.</text><g stroke="#6d7785" stroke-width="2.5"><line x1="800" y1="130" x2="930" y2="60"/><line x1="800" y1="130" x2="950" y2="130"/><line x1="800" y1="130" x2="930" y2="200"/><line x1="930" y1="60" x2="1080" y2="40"/><line x1="930" y1="60" x2="1100" y2="96"/><line x1="950" y1="130" x2="1100" y2="96"/><line x1="950" y1="130" x2="1100" y2="164"/><line x1="930" y1="200" x2="1100" y2="164"/><line x1="930" y1="200" x2="1080" y2="220"/></g><circle class="r" cx="800" cy="130" r="22" fill="none" stroke="#ff5a1f" stroke-width="3"/><circle cx="800" cy="130" r="22" fill="#ff5a1f"/><circle class="n1" cx="930" cy="60" r="15" fill="#8b95a3"/><circle class="n1" cx="950" cy="130" r="15" fill="#8b95a3"/><circle class="n1" cx="930" cy="200" r="15" fill="#8b95a3"/><circle class="n2" cx="1080" cy="40" r="11" fill="#8b95a3"/><circle class="n2" cx="1100" cy="96" r="11" fill="#8b95a3"/><circle class="n2" cx="1100" cy="164" r="11" fill="#8b95a3"/><circle cx="1080" cy="220" r="11" fill="#17120f" stroke="#ffd2b8" stroke-width="3" stroke-dasharray="5 4"/>
+</svg>
