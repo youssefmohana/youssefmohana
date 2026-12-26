@@ -16,7 +16,7 @@
   <b><a href="#-achievements">Achievements</a></b>
 </p>
 
-I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer vision for health and robotics, and I wrote an operating system in Rust.
+I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer vision for health and robotics, and I build systems and developer tools in Rust.
 
 - 🔭 Building an autism learning platform with FastAPI and PyTorch
 - 🎓 M.Sc. in Computer Science at AASTMT, GPA 3.96 / 4.0
@@ -24,25 +24,46 @@ I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer 
 
 ## 🚀 Featured work
 
-### [IronMind](https://github.com/youssefmohana/IronMind): an operating system for AI engineers
+### [IronMind](https://github.com/youssefmohana/IronMind): an operating system for AI agents
 
-<a href="https://github.com/youssefmohana/IronMind"><img src="https://raw.githubusercontent.com/youssefmohana/IronMind/HEAD/screenshots/desktop.png" alt="The IronMind desktop, with its clock, live system gauges and dock" width="100%"></a>
+<a href="https://github.com/youssefmohana/IronMind"><img src="https://raw.githubusercontent.com/youssefmohana/IronMind/HEAD/docs/assets/demo.gif" alt="A recording of IronMind: neofetch in the terminal, a chat, eight agents at work, and a small network learning" width="100%"></a>
 
-It boots into its own kernel, with no Linux or Windows underneath. The scheduler, drivers, file system, desktop and language-model engine are about 34,000 lines of Rust.
+**Let AI agents work on your PC, without handing them your PC.** IronMind boots into its own kernel, with no Linux or Windows underneath. The kernel, drivers, desktop, shell and language-model engine are about 49,000 lines of Rust, in one 5.4 MB file.
+
+- 🧠 Up to 32 agents share one copy of a model
+- 🛡️ Programs run cut off from the kernel, and their file changes wait for your yes
+- 🖥️ 16 apps, 140 shell commands, and Arabic support
 
 | On the same laptop | IronMind | Linux |
 |---|---:|---:|
-| 8 AI agents sharing one model | **101.5 tokens/s** | 43.0 as 8 programs, 97.0 as one |
-| Loading a model from disk | **0.36 s** | 0.52 s |
-| One chat, alone | 36.7 tokens/s | **40.4 tokens/s** |
+| 8 AI agents | **122 tokens/s** | 42 as 8 programs, 118 as one |
+| Starting a cut-off program | **2.1 ms** | 6.2 ms with bubblewrap |
+| Loading a model from disk | **0.33 s** | 0.97 s |
+| One chat, alone | 38.8 tokens/s | **41.1 tokens/s** |
 
-[See every benchmark and how it was measured](https://github.com/youssefmohana/IronMind/blob/HEAD/docs/benchmarks.md)
+IronMind is young and tested only in virtual machines. [See every benchmark](https://github.com/youssefmohana/IronMind/blob/HEAD/docs/benchmarks.md)
+
+### [Tellback](https://github.com/youssefmohana/Dev-Tellback): your AI wrote it, can you say what it does? 🆕
+
+<a href="https://github.com/youssefmohana/Dev-Tellback"><img src="https://raw.githubusercontent.com/youssefmohana/Dev-Tellback/HEAD/docs/images/hero.svg" alt="Tellback: the agent said all tests pass, and Tellback found edits made after the last test run" width="100%"></a>
+
+For the person who signs off on code an AI wrote. Tellback shows what changed in each function, who calls it, and what the agent never mentioned. It works from your code, git history and the agent's own log. There is no AI model inside, and the review stays on your computer.
+
+Written in Rust. Works in VS Code, Cursor, Windsurf and VSCodium, and in other editors through a language server.
+
+<details>
+<summary><b>Watch a review</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/youssefmohana/Dev-Tellback/HEAD/docs/gifs/review.gif" alt="The Tellback Review page: changed functions, with facts, callers and the difference" width="100%">
+</details>
 
 ### [PaperMorph](https://github.com/youssefmohana/PaperMorph): new shape, same words
 
 <a href="https://github.com/youssefmohana/PaperMorph"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/banner.svg" alt="PaperMorph: new shape, same words" width="100%"></a>
 
 A skill for Claude and Codex that moves a finished paper into a journal or conference template, between Word and LaTeX in both directions. Scripts compare every word with the original, so the text stays yours.
+
+<a href="https://github.com/youssefmohana/PaperMorph"><img src="https://img.shields.io/github/stars/youssefmohana/PaperMorph?style=flat-square&color=6b5fc7" alt="PaperMorph stars"></a>
 
 ### [Enhancement MultiAgent](https://github.com/youssefmohana/EnhancmentMultiAgent): smarter data augmentation
 
