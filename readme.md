@@ -83,19 +83,19 @@ I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer 
 
 <br>
 
-<h3><a href="https://youssefmohana.github.io/balagha/"><img src="assets/balagha.svg" alt="Balagha: Lessons in Quranic Rhetoric, as an interactive book" width="100%"></a></h3>
+<h3><a href="https://youssefmohana.github.io/balagha/"><img src="assets/balagha.svg" alt="Balagha: Quranic rhetoric, in two interactive books" width="100%"></a></h3>
 
-🆕 **A textbook on the rhetoric of the Quran, turned into a website you can read, search and practise with.** It is the interactive edition of <span dir="rtl">دروس في البلاغة القرآنية</span> by Dr. Hussam Muhammad Ayyub, in Arabic.
+🆕 **Two textbooks on the rhetoric of the Quran and Hadith, turned into a website you can read, search and practise with.** They are <span dir="rtl">فصول في البلاغة القرآنية</span> and <span dir="rtl">بلاغة القرآن والحديث</span> by Dr. Hussam Muhammad Ayyub, in Arabic, published with his permission.
 
 <p align="center">
-<a href="https://youssefmohana.github.io/balagha/"><img src="assets/balagha-home.png" alt="The home page: the book's title, and a verse in an arch that asks which word carries the rhetorical device" width="49%"></a> <a href="https://youssefmohana.github.io/balagha/#page/93"><img src="assets/balagha-page.png" alt="A page of the book: a verse with the key word in orange, and the author's explanation below" width="49%"></a>
+<a href="https://youssefmohana.github.io/balagha/"><img src="assets/balagha-home.png" alt="The start page: two 3D books, one blue and one green, that open when you choose them" width="49%"></a> <a href="https://youssefmohana.github.io/balagha/#page/93"><img src="assets/balagha-page.png" alt="A page of the book: a verse with the key word in orange, and the author's explanation below" width="49%"></a>
 </p>
 
 | 📖 Read | 🔎 Search | 🎯 Practise | 🤖 Ask Claude |
 |---|---|---|---|
-| All 170 pages, with turning pages. Works offline after the first visit. | 219 explained passages, found without typing the vowel marks | 204 flashcards and the book's 46 exercises | An MCP server lets Claude look up a verse and cite the page |
+| All 282 pages of both books, with turning pages. Works offline after the first visit. | 553 explained passages: 508 from the Quran, and 45 hadiths, letters, supplications and sermons | Flashcards that come back when you need them, and the books' 186 exercises | An MCP server lets Claude look up a verse or hadith and cite the book and page |
 
-<p><a href="https://youssefmohana.github.io/balagha/"><kbd>&nbsp;▶&nbsp;Open&nbsp;the&nbsp;book&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/balagha"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/balagha#use-the-book-with-an-llm-mcp"><kbd>&nbsp;🤖&nbsp;Connect&nbsp;Claude&nbsp;</kbd></a></p>
+<p><a href="https://youssefmohana.github.io/balagha/"><kbd>&nbsp;▶&nbsp;Open&nbsp;the&nbsp;books&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/balagha"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/balagha#use-the-book-with-an-llm-mcp"><kbd>&nbsp;🤖&nbsp;Connect&nbsp;Claude&nbsp;</kbd></a></p>
 
 <br>
 
