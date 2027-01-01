@@ -64,22 +64,38 @@ I'm a research engineer and tech mentor from Egypt 🇪🇬. I work on computer 
 
 <h3><a href="https://github.com/youssefmohana/PaperMorph"><img src="assets/papermorph.svg" alt="PaperMorph: new shape, same words" width="100%"></a></h3>
 
-**Change the template, not the words.** PaperMorph is a skill for Claude and Codex that moves a finished paper into a new template, between Word and LaTeX in both directions, and scripts compare every word with the original.
+**Change the template, not the words.** PaperMorph is a skill for Claude and Codex that moves a finished paper, or a whole thesis, into a new template, between Word and LaTeX in both directions, and scripts compare every word with the original.
 
 <p align="center">
 <a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-words.svg" alt="Same words: every line of the old page is found again on the new page" width="49%"></a> <a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-template.svg" alt="Any template, both ways: Word or LaTeX in, Word or LaTeX out" width="49%"></a>
-<a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-look.svg" alt="Four reviewers look at the pages: a picture that covers text is found and moved" width="49%"></a> <a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-references.svg" alt="References checked: wrong ones are marked, related papers go into a separate file" width="49%"></a>
+<a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-thesis.svg" alt="A whole thesis: Word file and university template in, one book out, and a marked copy that shows the sections to update" width="49%"></a> <a href="https://github.com/youssefmohana/PaperMorph#features"><img src="https://raw.githubusercontent.com/youssefmohana/PaperMorph/HEAD/assets/feature-references.svg" alt="References checked: wrong ones are marked, related papers go into a separate file" width="49%"></a>
 </p>
 
-🆕 **Reference Finder:** if you ask, it looks up your references in public databases and suggests related papers in a separate file. Nothing is sent before you say yes.
+🆕 **New in version 1.5:** five gates stand before delivery: same text, template, layout, guard and a final audit. While one is shut, the paper is marked as not delivered.
 
 | 📄 3 published papers | ✍️ Text | 📚 References | 🔗 Citations |
 |---|---|---|---|
 | Moved from their own LaTeX style to IEEE | 2,097 blocks compared, **0 changed** | **176 of 176** kept | **320 of 320** kept |
 
-<sub>In one of the three papers, four author commands still need a look by a person.</sub>
+<sub>In one of the three papers, four author commands still need a look by a person. Against Claude working alone, PaperMorph is not cheaper or faster, and <a href="https://github.com/youssefmohana/PaperMorph#with-and-without-papermorph">the losses are published too</a>.</sub>
 
-<p><a href="https://github.com/youssefmohana/PaperMorph"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#quick-start"><kbd>&nbsp;▶&nbsp;Quick&nbsp;start&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#how-it-works"><kbd>&nbsp;⚙️&nbsp;How&nbsp;it&nbsp;works&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#tried-on-published-papers"><kbd>&nbsp;📊&nbsp;Results&nbsp;</kbd></a></p>
+<p><a href="https://github.com/youssefmohana/PaperMorph"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#quick-start"><kbd>&nbsp;▶&nbsp;Quick&nbsp;start&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#how-it-works"><kbd>&nbsp;⚙️&nbsp;How&nbsp;it&nbsp;works&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/PaperMorph#with-and-without-papermorph"><kbd>&nbsp;📊&nbsp;Benchmark&nbsp;</kbd></a></p>
+
+<br>
+
+<h3><a href="https://youssefmohana.github.io/balagha/"><img src="assets/balagha.svg" alt="Balagha: Lessons in Quranic Rhetoric, as an interactive book" width="100%"></a></h3>
+
+🆕 **A textbook on the rhetoric of the Quran, turned into a website you can read, search and practise with.** It is the interactive edition of <span dir="rtl">دروس في البلاغة القرآنية</span> by Dr. Hussam Muhammad Ayyub, in Arabic.
+
+<p align="center">
+<a href="https://youssefmohana.github.io/balagha/"><img src="assets/balagha-home.png" alt="The home page: the book's title, and a verse in an arch that asks which word carries the rhetorical device" width="49%"></a> <a href="https://youssefmohana.github.io/balagha/#page/93"><img src="assets/balagha-page.png" alt="A page of the book: a verse with the key word in orange, and the author's explanation below" width="49%"></a>
+</p>
+
+| 📖 Read | 🔎 Search | 🎯 Practise | 🤖 Ask Claude |
+|---|---|---|---|
+| All 170 pages, with turning pages. Works offline after the first visit. | 219 explained passages, found without typing the vowel marks | 204 flashcards and the book's 46 exercises | An MCP server lets Claude look up a verse and cite the page |
+
+<p><a href="https://youssefmohana.github.io/balagha/"><kbd>&nbsp;▶&nbsp;Open&nbsp;the&nbsp;book&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/balagha"><kbd>&nbsp;⭐&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/youssefmohana/balagha#use-the-book-with-an-llm-mcp"><kbd>&nbsp;🤖&nbsp;Connect&nbsp;Claude&nbsp;</kbd></a></p>
 
 <br>
 
